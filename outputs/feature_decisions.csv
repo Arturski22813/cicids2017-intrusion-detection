@@ -1,0 +1,85 @@
+,decision,auc_alone,eta2_capture
+Bwd PSH Flags,dropped: constant (one value in 2.83M rows),,
+Bwd URG Flags,dropped: constant (one value in 2.83M rows),,
+Fwd Avg Bytes/Bulk,dropped: constant (one value in 2.83M rows),,
+Fwd Avg Packets/Bulk,dropped: constant (one value in 2.83M rows),,
+Fwd Avg Bulk Rate,dropped: constant (one value in 2.83M rows),,
+Bwd Avg Bytes/Bulk,dropped: constant (one value in 2.83M rows),,
+Bwd Avg Packets/Bulk,dropped: constant (one value in 2.83M rows),,
+Bwd Avg Bulk Rate,dropped: constant (one value in 2.83M rows),,
+Fwd Header Length.1,dropped: exact copy of Fwd Header Length,,
+SYN Flag Count,dropped: exact copy of Fwd PSH Flags,,
+CWE Flag Count,dropped: exact copy of Fwd URG Flags (near-constant),,
+Subflow Bwd Packets,dropped: exact copy of Total Backward Packets,,
+Subflow Fwd Packets,dropped: exact copy of Total Fwd Packets,,
+Flow ID,"dropped: identifier / testbed address, never a model input",,
+Source IP,"dropped: identifier / testbed address, never a model input",,
+Source Port,"dropped: identifier / testbed address, never a model input",,
+Destination IP,"dropped: identifier / testbed address, never a model input",,
+Destination Port,"dropped: identifier / testbed address, never a model input",,
+Timestamp,"dropped: identifier / testbed address, never a model input",,
+Init_Win_bytes_backward,"dropped: leakage risk: fingerprints the sender's TCP/IP stack, i.e. the attacker host",0.6218225255876202,0.0014723622359816423
+min_seg_size_forward,"dropped: leakage risk: fingerprints the sender's TCP/IP stack, i.e. the attacker host",0.5941321101190961,0.001498655387512019
+Init_Win_bytes_forward,"dropped: leakage risk: fingerprints the sender's TCP/IP stack, i.e. the attacker host",0.5867746174149959,0.0049706458157863995
+Fwd URG Flags,dropped: near-constant (one value in >99.97% of rows),,
+RST Flag Count,dropped: near-constant (one value in >99.97% of rows),,
+ECE Flag Count,dropped: near-constant (one value in >99.97% of rows),,
+Fwd IAT Max,retained,0.800152312074476,0.0003319491078266213
+Fwd IAT Mean,retained,0.7928207292826064,0.0003207694213118497
+Min Packet Length,retained,0.7925356818201871,0.004045407998398122
+Bwd Packets/s,retained,0.7915532289096875,0.0002352003358146336
+Fwd Packet Length Min,retained,0.7833882366271345,0.004128541820154525
+Fwd IAT Total,retained,0.7712772862281425,0.00027368843010346295
+Fwd IAT Std,retained,0.7710875373095312,0.0031112729183220248
+Bwd Packet Length Std,retained,0.7698820387471451,0.0028683856428665016
+Bwd Packet Length Min,retained,0.7642239466082761,0.002596310301530257
+Flow Bytes/s,retained,0.7602790120663396,0.021589531440008757
+Idle Max,retained,0.7538887663545454,0.0011734060959857487
+Idle Mean,retained,0.7535995310044357,0.001200867496333719
+Idle Min,retained,0.7523639759759,0.001207686871847369
+Fwd Header Length,retained,0.7475468139198761,0.000791825581250621
+Flow IAT Std,retained,0.7260700244037116,0.004674659154602987
+Protocol,retained,0.7176605802347514,0.006528819419889112
+Flow IAT Max,retained,0.7079778377921302,0.014305007252412063
+Fwd Packets/s,retained,0.7023998928895567,0.014427642169545266
+Bwd IAT Std,retained,0.7008100071305676,0.002591162214216567
+Flow Packets/s,retained,0.7007870734002352,0.014341929412895593
+Total Fwd Packets,retained,0.6997580562669263,0.00039684834187253066
+Flow IAT Mean,retained,0.6981254048337361,0.014516969367861145
+Fwd Packet Length Std,retained,0.6942998496407433,0.0058093954841822205
+Packet Length Std,retained,0.6870962847557869,0.008763338300028024
+Packet Length Variance,retained,0.6870962767395402,0.008763338103631066
+Flow Duration,retained,0.6792510244816411,0.013045924375124982
+ACK Flag Count,retained,0.6774750617961537,0.0030262866268107344
+Bwd Packet Length Max,retained,0.6678614607339999,0.00713455436596607
+Active Mean,retained,0.6677747812586617,0.0010472019396164049
+Active Max,retained,0.6676426763184619,0.0010789536861693185
+Active Min,retained,0.6675542826689662,0.0010504012774327934
+Max Packet Length,retained,0.6633956390477954,0.010467304675950842
+Bwd Packet Length Mean,retained,0.6633542446527979,0.00661942149059981
+Avg Bwd Segment Size,retained,0.6633542446527979,0.00661942149059981
+Packet Length Mean,retained,0.652652629136072,0.011615364772013638
+Average Packet Size,retained,0.6522604319106996,0.011527623084010176
+Total Length of Bwd Packets,retained,0.6489650451726264,0.006403206257771965
+Subflow Bwd Bytes,retained,0.6489650451726264,0.006403206257858571
+Flow IAT Min,retained,0.6478314300481003,0.0015930858168154718
+Bwd IAT Max,retained,0.6417631383481001,0.0007319052890541855
+Bwd IAT Mean,retained,0.6374410436066862,0.0007418816320486435
+Down/Up Ratio,retained,0.6372052685057248,0.0017850351522574583
+Bwd IAT Total,retained,0.6275869062940368,0.0007232997196752259
+Bwd Header Length,retained,0.6082610283310789,0.0033082194032156473
+Bwd IAT Min,retained,0.6012062279506546,0.0002758257451047145
+FIN Flag Count,retained,0.6000162570084627,0.0005178266742532636
+Total Backward Packets,retained,0.5882705561693735,0.0021977612910641215
+Fwd Packet Length Max,retained,0.5705992563790457,0.012503583955467213
+PSH Flag Count,retained,0.5601826473917795,0.018695116426280557
+Total Length of Fwd Packets,retained,0.555674146155924,0.01154228161237371
+Subflow Fwd Bytes,retained,0.555674146155924,0.01154228161237371
+URG Flag Count,retained,0.5456659873342475,0.001346101513419828
+Active Std,retained,0.5402220360998036,0.0006279158559655105
+Fwd Packet Length Mean,retained,0.5325611172848435,0.013939826839599968
+Avg Fwd Segment Size,retained,0.5325611172848435,0.013939826839599968
+Idle Std,retained,0.5280989866293377,0.0006227610330740065
+Fwd IAT Min,retained,0.5190849329840834,0.0015724299137163953
+Fwd PSH Flags,retained,0.5142137078571576,0.001749944239465991
+act_data_pkt_fwd,retained,0.5053121007098743,0.007689882670545832
