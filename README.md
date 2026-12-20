@@ -1,3 +1,29 @@
+
+# CIC-IDS2017 | Intrusion Detection
+
+**Deep Learning in Cybersecurity — Assignment 1**
+
+**Artur Belgibaev | CS-2404 | Astana IT University**
+
+A binary network intrusion detection project comparing a
+PyTorch MLP, HistGradientBoosting, and Logistic Regression.
+
+### Key Results
+
+| Metric | Result |
+|---|---|
+| Dataset | 2.83 million network flows |
+| Best Test PR-AUC | 0.9933 (HistGB) |
+| MLP Test PR-AUC | 0.9806 |
+| MLP inference | ~5× faster than HistGB |
+| Evaluation | Leakage-free splits and unseen-attack tests |
+
+### Technologies
+
+Python · PyTorch · scikit-learn · pandas · NumPy · Jupyter
+
+---
+
 # Intrusion Detection on CIC-IDS2017 with a PyTorch MLP
 
 **Artur Belgibaev, CS-2404.** Assignment 1, Deep Learning in Cybersecurity, Astana IT University, 2026-2027. Completed 15 December 2026.
