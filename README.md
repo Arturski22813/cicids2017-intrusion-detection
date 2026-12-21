@@ -1,5 +1,5 @@
 
-# CIC-IDS2017 | Intrusion Detection
+# CIC-IDS2017 | Leakage-Free Intrusion Detection with PyTorch MLP
 
 **Deep Learning in Cybersecurity — Assignment 1**
 
