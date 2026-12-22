@@ -18,6 +18,19 @@ PyTorch MLP, HistGradientBoosting, and Logistic Regression.
 | MLP inference | ~5× faster than HistGB |
 | Evaluation | Leakage-free splits and unseen-attack tests |
 
+### Notebooks (executed, with all outputs)
+
+| Notebook | What is inside |
+|---|---|
+| [assignment1_cicids2017.ipynb](notebooks/assignment1_cicids2017.ipynb) | Full pipeline: data audit, leakage-free split, baselines, MLP training, test, regime shift, error analysis |
+| [error_groups.ipynb](notebooks/error_groups.ipynb) | What the missed flows have in common |
+
+If GitHub does not render a notebook, open it in
+[nbviewer](https://nbviewer.org/github/Arturski22813/cicids2017-intrusion-detection/blob/main/notebooks/assignment1_cicids2017.ipynb).
+
+All numbers in this README and in the report come from these notebooks
+(`outputs/results.json`, model checkpoints `outputs/mlp_seed*.pt`).
+
 ### Technologies
 
 Python · PyTorch · scikit-learn · pandas · NumPy · Jupyter
