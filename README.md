@@ -4,7 +4,7 @@
 
 Student: **Artur Belgibaev, Aibar Gayarov (CS-2404)**<br>
 Instructor: Tulenov Beibarys<br>
-15 December 2026
+20 December 2026
 
 [![Colab](https://img.shields.io/badge/Colab-Parts%20A--D-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/Arturski22813/cicids2017-intrusion-detection/blob/main/notebooks/assignment1_cicids2017.ipynb)
 [![Notebook](https://img.shields.io/badge/Notebook-with%20outputs-F37626?logo=jupyter&logoColor=white)](notebooks/assignment1_cicids2017.ipynb)
