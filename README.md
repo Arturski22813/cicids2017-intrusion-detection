@@ -1,45 +1,18 @@
+# Binary Network Intrusion Detection on CIC-IDS2017 with a PyTorch MLP
 
-# CIC-IDS2017 | Leakage-Free Intrusion Detection with PyTorch MLP
+**Deep Learning in Cybersecurity · Astana IT University · Assignment 1**
 
-**Deep Learning in Cybersecurity — Assignment 1**
+Student: **Artur Belgibaev, Aibar Gayarov (CS-2404)**<br>
+Instructor: Tulenov Beibarys<br>
+15 December 2026
 
-**Artur Belgibaev | CS-2404 | Astana IT University**
-
-A binary network intrusion detection project comparing a
-PyTorch MLP, HistGradientBoosting, and Logistic Regression.
-
-### Key Results
-
-| Metric | Result |
-|---|---|
-| Dataset | 2.83 million network flows |
-| Best Test PR-AUC | 0.9933 (HistGB) |
-| MLP Test PR-AUC | 0.9806 |
-| MLP inference | ~5× faster than HistGB |
-| Evaluation | Leakage-free splits and unseen-attack tests |
-
-### Notebooks (executed, with all outputs)
-
-| Notebook | What is inside |
-|---|---|
-| [assignment1_cicids2017.ipynb](notebooks/assignment1_cicids2017.ipynb) | Full pipeline: data audit, leakage-free split, baselines, MLP training, test, regime shift, error analysis |
-| [error_groups.ipynb](notebooks/error_groups.ipynb) | What the missed flows have in common |
-
-If GitHub does not render a notebook, open it in
-[nbviewer](https://nbviewer.org/github/Arturski22813/cicids2017-intrusion-detection/blob/main/notebooks/assignment1_cicids2017.ipynb).
-
-All numbers in this README and in the report come from these notebooks
-(`outputs/results.json`, model checkpoints `outputs/mlp_seed*.pt`).
-
-### Technologies
-
-Python · PyTorch · scikit-learn · pandas · NumPy · Jupyter
+[![Colab](https://img.shields.io/badge/Colab-Parts%20A--D-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/Arturski22813/cicids2017-intrusion-detection/blob/main/notebooks/assignment1_cicids2017.ipynb)
+[![Notebook](https://img.shields.io/badge/Notebook-with%20outputs-F37626?logo=jupyter&logoColor=white)](notebooks/assignment1_cicids2017.ipynb)
+[![Report](https://img.shields.io/badge/Report-PDF-1F6FEB)](report/Belgibaev_Artur_Assignment_1.pdf)
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-MLP-EE4C2C?logo=pytorch&logoColor=white)
 
 ---
-
-# Intrusion Detection on CIC-IDS2017 with a PyTorch MLP
-
-**Artur Belgibaev, CS-2404.** Assignment 1, Deep Learning in Cybersecurity, Astana IT University, 2026-2027. Completed 15 December 2026.
 
 The project classifies network flows as benign or attack and asks a harder question than most notebooks on this dataset: what is left of the score when Train and Test share no session, and when the attack is new?
 
@@ -66,6 +39,17 @@ Main findings:
 - **The split matters.** With a random row split, 48.9% of test flows share a session with Train, and recall looks like 0.97.
 - **The threshold breaks before the ranking does.** The MLP ranks flows well, but its validation-tuned threshold is too strict for attacks that change shape.
 - **TCP-stack features are a trap.** They raise HistGB recall on Test to 0.96 and drop it to 0.003 on Friday.
+
+## Notebooks
+
+Both notebooks are executed and saved with all outputs (tables, figures, logs).
+
+| Notebook | Open | What is inside |
+|---|---|---|
+| `assignment1_cicids2017.ipynb` | [GitHub](notebooks/assignment1_cicids2017.ipynb) · [Colab](https://colab.research.google.com/github/Arturski22813/cicids2017-intrusion-detection/blob/main/notebooks/assignment1_cicids2017.ipynb) · [nbviewer](https://nbviewer.org/github/Arturski22813/cicids2017-intrusion-detection/blob/main/notebooks/assignment1_cicids2017.ipynb) | Parts A–D: data audit, leakage-free split, baselines, MLP, test, regime shift, error analysis |
+| `error_groups.ipynb` | [GitHub](notebooks/error_groups.ipynb) · [Colab](https://colab.research.google.com/github/Arturski22813/cicids2017-intrusion-detection/blob/main/notebooks/error_groups.ipynb) | What the missed flows have in common |
+
+All numbers in this README and in the report come from these notebooks (`outputs/results.json`, checkpoints `outputs/mlp_seed*.pt`).
 
 ## Structure
 
